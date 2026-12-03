@@ -1,39 +1,76 @@
 {
   "providers": [
     {
-      "chars": ["ꐐ"],
+      "chars": [
+	    "ꐐ"
+	  ],
       "file": "minecraft:custom/tab_icon.png",
       "ascent": 45,
       "height": 57,
       "type": "bitmap"
     },
     {
-      "chars": ["ꐓ"],
+      "chars": [
+	    "ꐓ"
+	  ],
       "file": "minecraft:custom/menu_icon.png",
       "ascent": 0,
       "height": 84,
       "type": "bitmap"
     },
     {
+      "chars": [
+	    "ϖ"
+	  ],		
       "type": "bitmap",
-      "file": "minecraft:ranks/default.png",
-      "chars": ["ϖ"],
-      "ascent": 9,
-      "height": 12
+      "file": "ranks/default.png",
+      "ascent": 13,
+      "height": 19
     },
     {
+      "chars": [
+	    "ɶ"
+	  ],		
       "type": "bitmap",
-      "file": "minecraft:ranks/staff.png",
-      "chars": ["ϧ"],
-      "ascent": 9,
-      "height": 11
+      "file": "ranks/staff.png",
+      "ascent": 13,
+      "height": 19
     },
     {
+      "chars": [
+	    "Ϡ"
+	  ],	
       "type": "bitmap",
-      "file": "minecraft:ranks/media.png",
-      "chars": ["Ϡ"],
-      "ascent": 11,
-      "height": 15
-    }
+      "file": "ranks/media.png",
+      "ascent": 13,
+      "height": 19
+    },
+    {
+      "chars": [
+	    "Ƿ"
+	  ],	
+      "type": "bitmap",
+      "file": "ranks/helper.png",
+      "ascent": 13,
+      "height": 19
+    },
+    {
+      "chars": [
+	    "ɰ"
+	  ],	
+      "type": "bitmap",
+      "file": "ranks/moder.png",
+      "ascent": 13,
+      "height": 19
+    },
+    {
+      "chars": [
+	    "ϧ"
+	  ],	
+      "type": "bitmap",
+      "file": "ranks/admin.png",
+      "ascent": 13,
+      "height": 19
+    }	
   ]
 }
