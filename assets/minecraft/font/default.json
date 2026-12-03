@@ -1,0 +1,41 @@
+
+{
+  "providers": [
+    {
+      "chars": ["ꐐ"],
+      "file": "minecraft:custom/tab_icon.png",
+      "ascent": 45,
+      "height": 57,
+      "type": "bitmap"
+    },
+    {
+      "chars": ["ꐓ"],
+      "file": "minecraft:custom/menu_icon.png",
+      "ascent": 0,
+      "height": 84,
+      "type": "bitmap"
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:ranks/default.png",
+      "chars": ["ϖ"],
+      "ascent": 15,
+      "height": 26
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:ranks/staff.png",
+      "chars": ["ϧ"],
+      "ascent": 15,
+      "height": 26
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:ranks/media.png",
+      "chars": ["Ϡ"],
+      "ascent": 15,
+      "height": 26
+    }
+  ]
+}
+
