@@ -18,22 +18,22 @@
       "type": "bitmap",
       "file": "minecraft:ranks/default.png",
       "chars": ["ϖ"],
-      "ascent": 8,
-      "height": 9
+      "ascent": 12,
+      "height": 16
     },
     {
       "type": "bitmap",
       "file": "minecraft:ranks/staff.png",
       "chars": ["ϧ"],
-      "ascent": 8,
-      "height": 9
+      "ascent": 12,
+      "height": 16
     },
     {
       "type": "bitmap",
       "file": "minecraft:ranks/media.png",
       "chars": ["Ϡ"],
-      "ascent": 8,
-      "height": 9
+      "ascent": 12,
+      "height": 16
     }
   ]
 }
