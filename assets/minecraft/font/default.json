@@ -1,4 +1,3 @@
-
 {
   "providers": [
     {
@@ -19,23 +18,22 @@
       "type": "bitmap",
       "file": "minecraft:ranks/default.png",
       "chars": ["ϖ"],
-      "ascent": 15,
-      "height": 26
+      "ascent": 8,
+      "height": 9
     },
     {
       "type": "bitmap",
       "file": "minecraft:ranks/staff.png",
       "chars": ["ϧ"],
-      "ascent": 15,
-      "height": 26
+      "ascent": 8,
+      "height": 9
     },
     {
       "type": "bitmap",
       "file": "minecraft:ranks/media.png",
       "chars": ["Ϡ"],
-      "ascent": 15,
-      "height": 26
+      "ascent": 8,
+      "height": 9
     }
   ]
 }
-
